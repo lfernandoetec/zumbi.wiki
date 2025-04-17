@@ -1,4 +1,8 @@
 
+# Concept Art
+## Personagem Aria
+![personagem aria](https://raw.githubusercontent.com/lfernandoetec/zumbi/main/personagens/aria.png)
+
 # 🎮 Game Design Document – "Faculdade Infectada"
 
 ## 1. Visão Geral
